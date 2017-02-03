@@ -9,4 +9,6 @@
  - Network is set in the map
  - In a new map, ad the feature layers, vecotr tiles, locators and network and create mmpk
 
+Make sure all your layers, basemaps and locators are in the same spatial reference. 
+
 
