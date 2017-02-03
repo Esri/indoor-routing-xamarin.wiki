@@ -11,4 +11,6 @@
 
 Make sure all your layers, basemaps and locators are in the same spatial reference. 
 
+#Customizing the Indoor Navigation App
+ - Once the mmpk is published, in the AppSettings.cs, change the PortalItemID and PortalItemName to the new values
 
