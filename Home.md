@@ -13,3 +13,8 @@
 #Customizing the Indoor Navigation App
  - Once the mmpk is published, in the AppSettings.cs, change the PortalItemID and PortalItemName to the new values
 
+#Enabling current location
+In Xamarin Studio, open Info.plist
+Click on the Source tab at the bottom
+Add new entry at the bottom of the file and select Location When In Usage Description
+Add a description that fits your needs
