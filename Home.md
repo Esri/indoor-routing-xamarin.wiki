@@ -18,3 +18,6 @@ In Xamarin Studio, open Info.plist
 Click on the Source tab at the bottom
 Add new entry at the bottom of the file and select Location When In Usage Description
 Add a description that fits your needs
+
+#Deploying to test devices
+[https://developer.xamarin.com/guides/ios/getting_started/installation/device_provisioning/#Add_a_Device](https://developer.xamarin.com/guides/ios/getting_started/installation/device_provisioning/#Add_a_Device)
