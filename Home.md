@@ -1,4 +1,4 @@
-#Indoor Navigation with Xamarin for iOS
+#Indoor Routing with Xamarin for iOS
 
 #Data Prep
  - CAD data gets put into ArcGIS, get link from Craig to documentation
