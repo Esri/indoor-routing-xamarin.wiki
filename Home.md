@@ -21,3 +21,6 @@ Add a description that fits your needs
 
 #Deploying to test devices
 [https://developer.xamarin.com/guides/ios/getting_started/installation/device_provisioning/#Add_a_Device](https://developer.xamarin.com/guides/ios/getting_started/installation/device_provisioning/#Add_a_Device)
+
+#Licensing app 
+https://developers.arcgis.com/net/latest/wpf/guide/license-your-app.htm
