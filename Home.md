@@ -73,6 +73,7 @@ else
     this.IsReady = true;
 }
  ```
+![Checking Map Updates](../Assets/AppStartCheck.PNG)
 <center><img src="../Assets/AppStartCheck.PNG" width="300"  /></center>
 
 If a download is needed, the app uses the iOS [NSUrlSessionDownloadTask](https://github.com/xamarin/ios-samples/blob/master/SimpleBackgroundTransfer/SimpleBackgroundTransfer/SimpleBackgroundTransferViewController.cs) to download the mmpk. This insures that the mmpk is downloaded even if the user switches away from the app during the download.
