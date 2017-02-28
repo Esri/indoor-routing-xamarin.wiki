@@ -72,7 +72,7 @@ else
     this.IsReady = true;
 }
  ```
-<center><img src="./Assets/AppStartCheck.PNG" width="300"  /></center>
+<center><img src="https://github.com/Esri/indoor-routing-xamarin/blob/master/Assets/AppStartCheck.PNG" width="300"  /></center>
 
 If a download is needed, the app uses the iOS [NSUrlSessionDownloadTask](https://github.com/xamarin/ios-samples/blob/master/SimpleBackgroundTransfer/SimpleBackgroundTransfer/SimpleBackgroundTransferViewController.cs) to download the mmpk. This insures that the mmpk is downloaded even if the user switches away from the app during the download.
 
