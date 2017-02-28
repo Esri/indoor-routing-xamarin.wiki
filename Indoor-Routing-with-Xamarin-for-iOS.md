@@ -1,4 +1,3 @@
-# Indoor Routing with Xamarin for iOS
 Find your way around indoor spaces.
 
 ## Description
